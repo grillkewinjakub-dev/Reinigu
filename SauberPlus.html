@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SauberPlus – Reinigen mit Gefühl</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9fc;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #4CAF50, #2196F3);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+        }
+        header h1 {
+            font-size: 2.8em;
+            margin: 0;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+            display: inline-block;
+            animation: bounce 1s ease;
+        }
+        header h1 span.p {
+            color: #2196F3;
+        }
+        header p {
+            font-size: 1.3em;
+            margin-top: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+        header img.logo-icon {
+            width: 40px;
+            vertical-align: middle;
+            margin-left: 10px;
+        }
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        section {
+            margin-bottom: 50px;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 1s ease;
+        }
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        section h2 {
+            color: #4CAF50;
+            display: flex;
+            align-items: center;
+            font-size: 1.9em;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        section h2 img {
+            width: 30px;
+            margin-right: 12px;
+            animation: iconBounce 1s ease;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            background-color: #fff;
+            margin-bottom: 12px;
+            padding: 18px 22px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        ul li img {
+            width: 28px;
+            margin-right: 15px;
+        }
+        ul li:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        a {
+            color: #2196F3;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #4CAF50, #2196F3);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 20px;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+            filter: brightness(1.1);
+        }
+        footer {
+            background-color: #eee;
+            text-align: center;
+            padding: 22px;
+            font-size: 0.95em;
+            color: #555;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+        @keyframes iconBounce {
+            0%, 50%, 100% {transform: translateY(0);}
+            25% {transform: translateY(-5px);}
+            75% {transform: translateY(-3px);}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sauber<span class="p">Plus</span> <img class="logo-icon" src="https://img.icons8.com/ios-filled/50/ffffff/cleaning.png" alt="Reinigungsmittel"/></h1>
+        <p>Reinigen mit Gefühl</p>
+    </header>
+    <main>
+        <section class="fade">
+            <h2><img src="https://img.icons8.com/ios-filled/50/4CAF50/broom.png"/>Über uns</h2>
+            <p>Wir sind eine kleine, junge Reinigungsfirma, gegründet 2025. Bei SauberPlus legen wir großen Wert auf Qualität, Zuverlässigkeit und ein sauberes Arbeitsumfeld. Wir reinigen mit Herz und Gefühl – damit Sie sich in Ihren Räumen wohlfühlen.</p>
+        </section>
+        <section class="fade">
+            <h2><img src="https://img.icons8.com/ios-filled/50/2196F3/briefcase.png"/>Minijobs</h2>
+            <ul>
+                <li><img src="https://img.icons8.com/ios-filled/50/4CAF50/clock.png"/>Minijob: 13 € pro Stunde</li>
+                <li><img src="https://img.icons8.com/ios-filled/50/4CAF50/schedule.png"/>Flexible Arbeitszeiten</li>
+                <li><img src="https://img.icons8.com/ios-filled/50/4CAF50/map-marker.png"/>Einsatzorte: Herne, Recklinghausen, Bochum, Gelsenkirchen</li>
+            </ul>
+            <a href="mailto:info.sauberplus@web.de" class="button">Jetzt bewerben</a>
+        </section>
+        <section class="fade">
+            <h2><img src="https://img.icons8.com/ios-filled/50/4CAF50/contacts.png"/>Kontakt</h2>
+            <p>E-Mail: <a href="mailto:info.sauberplus@web.de">info.sauberplus@web.de</a></p>
+            <p>Telefon: <a href="tel:+491794361303">01794361303</a></p>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 SauberPlus – Alle Rechte vorbehalten
+    </footer>
+
+    <script>
+        const sections = document.querySelectorAll('.fade');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.2 });
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
